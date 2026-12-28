@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ku" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=1.0,user-scalable=no">
+<title>SAEED HARKI | Official Bio</title>
+<style>html,body{margin:0;padding:0;background:#07080a;color:#f4f5f7;font-family:sans-serif}</style>
+</head>
+<body oncontextmenu="return false;">
+<div id="app"></div>
+<script>
+(function(){
+  document.addEventListener('keydown',function(e){
+    if(e.key==='F12'||(e.ctrlKey&&e.shiftKey&&['I','J','C'].includes(e.key.toUpperCase()))||(e.ctrlKey&&e.key.toUpperCase()==='U')){
+      e.preventDefault();return false;
+    }
+  });
+
+  const style=document.createElement('style');
+  style.textContent=`
+    :root{--obsidian:#07080a;--surface:#0e1015;--surface-elevated:#151821;--gold:#e6b84c;--gold-soft:rgba(230,184,76,.16);--gold-border:rgba(230,184,76,.34);--ink:#f4f5f7;--muted:#8f96a6;--line:rgba(255,255,255,.08);--badge:#229ed9}
+    *{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent;user-select:none;-webkit-user-select:none}
+    body{min-height:100vh;background-color:var(--obsidian);background-image:radial-gradient(ellipse 80% 45% at 50% -10%,rgba(230,184,76,.14),transparent 65%),linear-gradient(to bottom,rgba(255,255,255,.025) 1px,transparent 1px),linear-gradient(to right,rgba(255,255,255,.025) 1px,transparent 1px);background-size:100% 100%,36px 36px,36px 36px;color:var(--ink);font-family:'Noto Kufi Arabic','Space Grotesk',sans-serif;display:flex;justify-content:center;align-items:flex-start;padding:36px 16px 52px}
+    .shell{width:100%;max-width:440px;display:flex;flex-direction:column;gap:18px}
+    .hero-card{position:relative;background:linear-gradient(165deg,rgba(21,24,33,.92),rgba(11,13,18,.96));border:1px solid var(--line);border-radius:28px;padding:28px 22px 24px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.65)}
+    .hero-card::before{content:"";position:absolute;top:0;left:12%;right:12%;height:2px;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+    .hero-top{display:flex;align-items:center;justify-content:space-between;gap:14px;direction:ltr}
+    .identity{text-align:left;min-width:0}.eyebrow{display:inline-flex;align-items:center;gap:6px;font-family:'Space Grotesk',sans-serif;font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-bottom:6px}
+    .eyebrow .dot{width:6px;height:6px;border-radius:50%;background:var(--gold);box-shadow:0 0 8px var(--gold)}
+    .name-wrap{display:flex;align-items:center;gap:7px}.name-wrap h1{font-family:'Space Grotesk',sans-serif;font-size:1.38rem;font-weight:700;letter-spacing:.03em;color:#fff;white-space:nowrap}
+    .verified-svg{width:20px;height:20px;fill:var(--badge);flex-shrink:0;filter:drop-shadow(0 0 6px rgba(34,158,217,.55))}
+    .handle-line{font-family:'Space Grotesk',sans-serif;font-size:.8rem;color:var(--muted);margin-top:3px}
+    .hero-bio{margin-top:18px;padding-top:16px;border-top:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:.83rem;color:#c8ceda}
+    .pill{font-family:'Space Grotesk',sans-serif;font-size:.68rem;color:var(--gold);background:var(--gold-soft);border:1px solid var(--gold-border);padding:4px 10px;border-radius:999px;white-space:nowrap;direction:ltr}
+    .section-label{display:flex;align-items:center;justify-content:space-between;padding:0 6px;font-size:.78rem;color:var(--muted)}
+    .stack{display:flex;flex-direction:column;gap:10px}
+    .link-row{display:flex;align-items:center;justify-content:space-between;text-decoration:none;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:13px 15px;direction:ltr;transition:.22s}
+    .link-row:hover{transform:translateY(-2px);background:var(--surface-elevated);border-color:var(--gold-border)}
+    .link-main{display:flex;align-items:center;gap:13px}.badge-icon{width:44px;height:44px;border-radius:14px;display:grid;place-items:center;font-size:1.2rem;color:#fff;flex-shrink:0}
+    .snap .badge-icon{background:#fffc00;color:#090a0d}.tt .badge-icon{background:#14171f;border:1px solid rgba(255,255,255,.14)}.tg .badge-icon{background:#229ed9}.ig .badge-icon{background:linear-gradient(135deg,#f58529,#dd2a7b,#8134af)}.fb .badge-icon{background:#1877f2}
+    .link-meta{display:flex;flex-direction:column;text-align:left}.link-title{font-family:'Space Grotesk',sans-serif;font-size:.96rem;font-weight:600}.link-sub{font-family:'Space Grotesk',sans-serif;font-size:.74rem;color:var(--muted);margin-top:2px}
+    .go-chip{width:34px;height:34px;border-radius:11px;background:rgba(255,255,255,.04);border:1px solid var(--line);display:grid;place-items:center;color:var(--muted);font-size:.78rem}
+    .inbox-card{background:linear-gradient(180deg,rgba(16,19,26,.96),rgba(11,13,18,.98));border:1px solid var(--line);border-radius:26px;padding:22px 18px;box-shadow:0 20px 45px rgba(0,0,0,.45)}
+    .inbox-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:16px}.inbox-head h2{font-size:.98rem;font-weight:700;color:#fff}.inbox-tag{font-family:'Space Grotesk',sans-serif;font-size:.68rem;color:var(--muted);border:1px solid var(--line);padding:3px 9px;border-radius:8px}
+    .field{margin-bottom:12px}.field label{display:block;font-size:.78rem;color:var(--muted);margin-bottom:6px}
+    .control{width:100%;background:var(--obsidian);border:1px solid var(--line);border-radius:15px;padding:12px 14px;color:var(--ink);font-family:'Noto Kufi Arabic','Space Grotesk',sans-serif;font-size:.87rem;outline:none;user-select:text;-webkit-user-select:text}
+    textarea.control{min-height:104px;resize:none}
+    .send-btn{position:relative;width:100%;margin-top:6px;border:1px solid rgba(255,232,163,.55);border-radius:17px;padding:14px 20px;background:linear-gradient(135deg,#f7d06b 0%,#e6b84c 48%,#c88e1b 100%);color:#090a0d;font-family:'Noto Kufi Arabic',sans-serif;font-size:.96rem;font-weight:800;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:10px}
+    .feedback{margin-top:12px;padding:10px 12px;border-radius:12px;font-size:.82rem;text-align:center;display:none}.feedback.ok{display:block;background:rgba(34,197,94,.12);border:1px solid rgba(34,197,94,.35);color:#4ade80}.feedback.err{display:block;background:rgba(239,68,68,.12);border:1px solid rgba(239,68,68,.35);color:#f87171}
+    .foot{text-align:center;font-family:'Space Grotesk',sans-serif;font-size:.72rem;color:var(--muted);direction:ltr;padding-top:4px}.foot strong{color:var(--gold);font-weight:600}
+  `;
+  document.head.appendChild(style);
+
+  const fa=document.createElement('link');
+  fa.rel='stylesheet';
+  fa.href='https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css';
+  document.head.appendChild(fa);
+
+  const links=[
+    ['snap','fab fa-snapchat-ghost','Snapchat','sa3ed_h4rki1','https://snapchat.com/t/IrIn4W5n'],
+    ['tt','fab fa-tiktok','TikTok','@sa3ed_harki1','https://www.tiktok.com/@sa3ed_harki1'],
+    ['tg','fab fa-telegram-plane','Telegram','@s_1q1_s','https://t.me/s_1q1_s'],
+    ['ig','fab fa-instagram','Instagram','@sa3ed_harki2','https://www.instagram.com/sa3ed_harki2?bqrl=eDNqcjR1MzVjejk0&utm_source=qr'],
+    ['fb','fab fa-facebook-f','Facebook','SAEED HARKI','https://www.facebook.com/share/1GAzEsZQ5y/?mibextid=wwXIfr']
+  ].map(([cls,icon,title,sub,url])=>`
+    <a href="${url}" target="_blank" rel="noopener noreferrer" class="link-row ${cls}">
+      <div class="link-main"><div class="badge-icon"><i class="${icon}"></i></div><div class="link-meta"><span class="link-title">${title}</span><span class="link-sub">${sub}</span></div></div>
+      <div class="go-chip"><i class="fas fa-arrow-up-right-from-square"></i></div>
+    </a>`).join('');
+
+  document.getElementById('app').innerHTML=`
+    <main class="shell">
+      <header class="hero-card">
+        <div class="hero-top">
+          <div class="identity">
+            <div class="eyebrow"><span class="dot"></span>OFFICIAL BIO</div>
+            <div class="name-wrap"><h1>SAEED HARKI</h1><svg class="verified-svg" viewBox="0 0 24 24"><path d="M22.25 12c0-1.43-.88-2.67-2.19-3.34.46-1.39.2-2.9-.81-3.91s-2.52-1.27-3.91-.81c-.66-1.31-1.91-2.19-3.34-2.19s-2.67.88-3.33 2.19c-1.4-.46-2.91-.2-3.92.81s-1.26 2.52-.8 3.91c-1.31.67-2.2 1.91-2.2 3.34s.89 2.67 2.2 3.34c-.46 1.39-.21 2.9.8 3.91s2.52 1.26 3.91.81c.67 1.31 1.91 2.19 3.34 2.19s2.68-.88 3.34-2.19c1.39.45 2.9.2 3.91-.81s1.27-2.52.81-3.91c1.31-.67 2.19-1.91 2.19-3.34zm-11.71 4.2L6.8 12.46l1.41-1.42 2.26 2.26 4.8-5.23 1.47 1.36-6.2 6.77z"/></svg></div>
+            <div class="handle-line">@sa3ed_harki1 · Kurdistan</div>
+          </div>
+        </div>
+        <div class="hero-bio"><span>هەموو هەژمارە فەرمییەکان و پەیوەندیی ڕاستەوخۆ</span><span class="pill">5 PLATFORMS</span></div>
+      </header>
+      <div class="section-label"><span>تۆڕە کۆمەڵایەتییەکان</span><span>CHANNELS</span></div>
+      <section class="stack">${links}</section>
+      <section class="inbox-card">
+        <div class="inbox-head"><h2>ناردنی ناو و پرسیار</h2><span class="inbox-tag">DIRECT BOX</span></div>
+        <form id="contactForm">
+          <div class="field"><label for="senderName">ناو</label><input type="text" id="senderName" class="control" placeholder="ناوەکەت بنووسە (ئارەزوومەندانەیە)..." autocomplete="off"></div>
+          <div class="field"><label for="senderMsg">پرسیار یان پەیام</label><textarea id="senderMsg" class="control" placeholder="پرسیارەکەت لێرە بنووسە..." required></textarea></div>
+          <button type="submit" id="sendBtn" class="send-btn"><i class="fas fa-paper-plane"></i><span>ناردنی پەیام</span></button>
+        </form>
+        <div id="statusMsg" class="feedback"></div>
+      </section>
+      <footer class="foot">Developed by <strong>SAEED HARKI</strong></footer>
+    </main>
+  `;
+
+  const WORKER_URL='https://saeed-bio.saaedharki590.workers.dev';
+  const form=document.getElementById('contactForm'),sendBtn=document.getElementById('sendBtn'),statusMsg=document.getElementById('statusMsg');
+
+  form.addEventListener('submit',async function(e){
+    e.preventDefault();
+    const name=document.getElementById('senderName').value.trim()||'نەناسراو';
+    const message=document.getElementById('senderMsg').value.trim();
+    if(!message)return;
+    sendBtn.disabled=true;
+    sendBtn.innerHTML='<i class="fas fa-circle-notch fa-spin"></i> <span>دەنێردرێت...</span>';
+    statusMsg.className='feedback';statusMsg.style.display='none';
+    try{
+      const r=await fetch(WORKER_URL,{
+        method:'POST',
+        headers:{'Content-Type':'application/json'},
+        body:JSON.stringify({name,message})
+      });
+      const d=await r.json();
+      if(!d.ok)throw 0;
+      statusMsg.textContent='پەیامەکەت بە سەرکەوتوویی نێردرا ✅';statusMsg.className='feedback ok';form.reset();
+    }catch{
+      statusMsg.textContent='کێشەیەک لە ناردندا هەبوو، دووبارە هەوڵ بدەرەوە.';statusMsg.className='feedback err';
+    }finally{
+      sendBtn.disabled=false;sendBtn.innerHTML='<i class="fas fa-paper-plane"></i><span>ناردنی پەیام</span>';
+    }
+  });
+})();
+</script>
+</body>
+</html>
